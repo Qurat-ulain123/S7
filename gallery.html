@@ -1,119 +1,101 @@
+<!--
+    Centria Edu - Basics of Web Development
+modified by Quratulain
+-->
 
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Gallery | Centria Edu - S6</title>
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <meta name="author" content="Quratulain">
+    <link rel="icon" href="favicon.ico">
     <link rel="stylesheet" href="style.css">
 
+    <title>Centria Edu | Basics of Web Development</title>
 </head>
 
 <body>
-<header class="site-header">
-  <div class="nav-container">
 
-    <a href="index.html" class="logo">Basics of Web Development</a>
-
-    <nav class="main-nav">
-      <a href="index.html" >Home</a>
-      <a href="gallery.html" aria-current="page">Gallery</a>
-      <a href="contact.html" >Contact</a>
-    </nav>
-
-  </div>
-</header>
-
-    <header class="hdr">
+    <header>
         <div class="container">
-            <h1>Gallery</h1>
-            <p class="subtitle">A collection of images</p>
+            <nav>
+                <div class="logo">
+                    centria <span>edu</span>
+                </div>
+
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#topics">Topics</a></li>
+                    <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <main class="photo-gallery">
+    <main>
 
-        <section class="photo-card background-card">
-            <div class="card-content">
-                <h2>First Photograph</h2>
-                <p>
-                    This photograph is displayed as a faded background
-                    image. The overlay helps keep the text readable.
-                </p>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+
+                    <span class="label">Basics of Web Development</span>
+
+                    <h1>
+                        Gallery
+                    </h1>
+
+                    <p>
+                        On this page, you will practice integrating images into a web page's overall design.
+                    </p>
+
+                </div>
             </div>
         </section>
 
-        <section class="photo-card">
-            <img
-                class="grayscale-image"
-                src="image/2.jpeg"
-                alt="Second gallery photograph displayed in grayscale">
+        <section class="topics" id="topics">
+            <div class="container">
 
-            <div class="card-content">
-                <h2>Grayscale Image</h2>
-                <p>
-                    This photograph uses the CSS grayscale filter
-                    to create a black-and-white effect.
-                </p>
+                <h2>Gallery photos</h2>
+
+                <div class="cards">
+
+                    <article class="card" id="card1">
+                        <h3>Sea view</h3>
+                        <p>
+                            A beautiful view of the sea.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Tammerkoski</h3>
+                        <p>
+                            A scenic view of the Tammerkoski waterfall.
+                        </p>
+                        <img class="grayscale-image" src="images/tammerkoski.jpg" alt="A scenic view of the Tammerkoski waterfall">
+                    </article>
+
+                    <article class="card">
+                        <h3>Hakalahdenkatu</h3>
+                        <p>
+                            A scenic view of the Hakalahdenkatu area.
+                        </p>
+                        <a href="images/hakalahdenkatu.jpg">
+                            <img src="images/hakalahdenkatu.jpg" alt="A scenic view of the Hakalahdenkatu area">
+                        </a>
+                    </article>
+
+                </div>
             </div>
         </section>
 
-        <section class="photo-card">
-            <a href="image/3.jpeg" target="_blank" rel="noopener">
-                <img
-                    class="clickable-image"
-                    src="image/3.jpeg"
-                    alt="Third gallery photograph; click to open the original image">
-            </a>
-
-            <div class="card-content">
-                <h2>Clickable Image</h2>
-                <p>
-                    Click this photograph to open the original
-                    image in a separate browser tab.
-                </p>
-            </div>
-        </section>
-
-       
-
-        <section class="photo-card">
-            <img
-              
-                src="image/2.jpeg"
-                alt="Second gallery photograph displayed in grayscale">
-
-            <div class="card-content">
-                <h2>Grayscale Image</h2>
-                <p>
-                    This photograph uses the CSS grayscale filter
-                    to create a black-and-white effect.
-                </p>
-            </div>
-        </section>
-
-        <section class="photo-card">
-            <a href="image/3.jpeg" target="_blank" rel="noopener">
-                <img
-                  
-                    src="image/3.jpeg"
-                    alt="Third gallery photograph; click to open the original image">
-            </a>
-
-            <div class="card-content">
-                <h2>Clickable Image</h2>
-                <p>
-                    Click this photograph to open the original
-                    image in a separate browser tab.
-                </p>
-            </div>
-        </section>
     </main>
 
     <footer>
-        <p>Basics of Web Development | Modified by: Qurat-ul-ain</p>
+        <div class="container">
+            <p>&copy; Quratulain 2026 Centria Edu</p>
+        </div>
     </footer>
 
 </body>
